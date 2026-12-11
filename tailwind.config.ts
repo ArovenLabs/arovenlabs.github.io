@@ -92,7 +92,7 @@ const config: Config = {
         "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
         "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
         "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
-        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "600", "letterSpacing": "0.05em", "textTransform": "uppercase" }],
+        "label-sm": ["12px", { "lineHeight": "1.2", "fontWeight": "600", "letterSpacing": "0.05em" }],
         "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
         "title-md": ["20px", { "lineHeight": "1.4", "fontWeight": "600" }],
         "code-md": ["14px", { "lineHeight": "1.5", "letterSpacing": "-0.01em", "fontWeight": "500" }]
