@@ -22,6 +22,10 @@ export const metadata: Metadata = {
   title: 'AROVEN Labs — Claims Intelligence for Insurers',
   description:
     'Turn fragmented digital evidence into an auditable, confidence-scored claim verdict in hours rather than weeks. Built for insurers, MGAs, and TPAs.',
+  icons: {
+    icon: '/aroven-logo.png',
+    apple: '/aroven-logo.png',
+  },
   openGraph: {
     title: 'AROVEN Labs — Claims Intelligence for Insurers',
     description:

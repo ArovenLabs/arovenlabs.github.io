@@ -425,24 +425,11 @@ export default function ArovenLandingPage() {
         <div className={styles.container}>
           <div className={styles.headerInner}>
             <Link href="/" className={styles.brandLink} onClick={closeMobileMenu}>
-              <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-                <path
-                  d="M14 2.5L24 6.5V13.8C24 19.6 19.8 24.4 14 26C8.2 24.4 4 19.6 4 13.8V6.5L14 2.5Z"
-                  stroke="#38BDF8"
-                  strokeWidth="1.75"
-                  fill="#0B1220"
-                />
-                <path
-                  d="M9.5 14.3L12.6 17.4L18.8 11.2"
-                  stroke="#F8FAFC"
-                  strokeWidth="1.75"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-              <span className={styles.brandWordmark}>
-                AROVEN <span className={styles.brandBadge}>LABS</span>
-              </span>
+              <img
+                src="/aroven-logo.png"
+                alt="AROVEN Labs"
+                style={{ height: '32px', width: 'auto', display: 'block' }}
+              />
             </Link>
 
             <nav className={styles.desktopNav} aria-label="Primary navigation">
@@ -450,7 +437,7 @@ export default function ArovenLandingPage() {
                 How It Works
               </a>
               <a href="#architecture" className={styles.navLink}>
-                Aegis Engine
+                Aroven Engine
               </a>
               <a href="#verticals" className={styles.navLink}>
                 Verticals
@@ -506,7 +493,7 @@ export default function ArovenLandingPage() {
                       How It Works
                     </a>
                     <a href="#architecture" className={styles.mobileDrawerLink} onClick={closeMobileMenu}>
-                      Aegis Engine
+                      Aroven Engine
                     </a>
                     <a href="#verticals" className={styles.mobileDrawerLink} onClick={closeMobileMenu}>
                       Verticals
@@ -777,10 +764,10 @@ export default function ArovenLandingPage() {
               </ul>
             </div>
 
-            <div className={styles.comparisonAegis}>
+            <div className={styles.comparisonAroven}>
               <div className={styles.comparisonHeadingRow}>
                 <h3 className={styles.comparisonTitle}>Aroven Claims-Intelligence Layer</h3>
-                <span className={styles.comparisonTagAegis}>AROVEN AEGIS</span>
+                <span className={styles.comparisonTagAroven}>AROVEN AROVEN</span>
               </div>
               <ul className={styles.comparisonList}>
                 {AROVEN_COMPARISON.map((item) => (
@@ -800,7 +787,7 @@ export default function ArovenLandingPage() {
       </section>
 
       {/* =========================================================
-          SECTION 4: INTERACTIVE AEGIS 4-LAYER ENGINE (DARK)
+          SECTION 4: INTERACTIVE AROVEN 4-LAYER ENGINE (DARK)
          ========================================================= */}
       <section
         id="architecture"
@@ -809,7 +796,7 @@ export default function ArovenLandingPage() {
       >
         <div className={styles.container}>
           <div className={styles.sectionHeader}>
-            <p className={styles.eyebrowSectionDark}>02 / AEGIS INTELLIGENCE ARCHITECTURE</p>
+            <p className={styles.eyebrowSectionDark}>02 / AROVEN INTELLIGENCE ARCHITECTURE</p>
             <h2 id="architecture-title" className={styles.sectionTitleDark}>
               The claims-intelligence layer between Systems of Record and Systems of Action.
             </h2>
@@ -848,7 +835,7 @@ export default function ArovenLandingPage() {
             <div
               className={styles.layerTabList}
               role="tablist"
-              aria-label="Aegis intelligence engine layers"
+              aria-label="Aroven intelligence engine layers"
               aria-orientation="vertical"
             >
               {ENGINE_LAYERS.map((layer, idx) => {
@@ -888,7 +875,7 @@ export default function ArovenLandingPage() {
             >
               <div className={styles.schematicBox}>
                 <div className={styles.schematicHeader}>
-                  <span className={styles.schematicTitle}>Aegis Engine Pipeline</span>
+                  <span className={styles.schematicTitle}>Aroven Engine Pipeline</span>
                   <span className={styles.schematicActiveTag}>
                     ACTIVE: LAYER {activeLayer.id} · {activeLayer.code}
                   </span>
@@ -1266,24 +1253,11 @@ export default function ArovenLandingPage() {
           <div className={styles.footerGrid}>
             <div className={styles.footerBrandCol}>
               <Link href="/" className={styles.brandLink}>
-                <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-                  <path
-                    d="M14 2.5L24 6.5V13.8C24 19.6 19.8 24.4 14 26C8.2 24.4 4 19.6 4 13.8V6.5L14 2.5Z"
-                    stroke="#38BDF8"
-                    strokeWidth="1.75"
-                    fill="#0B1220"
-                  />
-                  <path
-                    d="M9.5 14.3L12.6 17.4L18.8 11.2"
-                    stroke="#F8FAFC"
-                    strokeWidth="1.75"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-                <span className={styles.brandWordmark}>
-                  AROVEN <span className={styles.brandBadge}>LABS</span>
-                </span>
+                <img
+                  src="/aroven-logo.png"
+                  alt="AROVEN Labs"
+                  style={{ height: '28px', width: 'auto', display: 'block' }}
+                />
               </Link>
               <p className={styles.footerDesc}>
                 Claims-intelligence infrastructure for insurers, MGAs, and TPAs.
@@ -1303,7 +1277,7 @@ export default function ArovenLandingPage() {
                 </li>
                 <li>
                   <a href="#architecture" className={styles.footerLink}>
-                    Aegis Engine
+                    Aroven Engine
                   </a>
                 </li>
                 <li>
@@ -1329,7 +1303,7 @@ export default function ArovenLandingPage() {
                 </li>
                 <li>
                   <a href="#architecture" className={styles.footerLink}>
-                    Aegis Engine
+                    Aroven Engine
                   </a>
                 </li>
                 <li>
