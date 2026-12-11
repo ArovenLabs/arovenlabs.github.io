@@ -428,7 +428,7 @@ export default function ArovenLandingPage() {
               <img
                 src="/aroven-logo.png"
                 alt="AROVEN Labs"
-                style={{ height: '32px', width: 'auto', display: 'block' }}
+                style={{ height: '48px', width: 'auto', display: 'block' }}
               />
             </Link>
 
@@ -1256,7 +1256,7 @@ export default function ArovenLandingPage() {
                 <img
                   src="/aroven-logo.png"
                   alt="AROVEN Labs"
-                  style={{ height: '28px', width: 'auto', display: 'block' }}
+                  style={{ height: '42px', width: 'auto', display: 'block' }}
                 />
               </Link>
               <p className={styles.footerDesc}>
