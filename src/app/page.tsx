@@ -1188,12 +1188,21 @@ export default function ArovenLandingPage() {
                 </div>
               ) : (
                 <form className={styles.contactForm} onSubmit={handleContactSubmit}>
+                  <input
+                    type="text"
+                    name="_gotcha"
+                    tabIndex={-1}
+                    autoComplete="off"
+                    aria-hidden="true"
+                    style={{ position: 'absolute', left: '-9999px', opacity: 0, height: 0, width: 0 }}
+                  />
                   <div className={styles.contactRow}>
                     <label className={styles.contactLabel}>
                       Name *
                       <input
                         type="text"
                         required
+                        maxLength={120}
                         value={contactName}
                         onChange={(e) => setContactName(e.target.value)}
                         placeholder="Jane Doe"
@@ -1205,6 +1214,7 @@ export default function ArovenLandingPage() {
                       <input
                         type="email"
                         required
+                        maxLength={160}
                         value={contactEmail}
                         onChange={(e) => setContactEmail(e.target.value)}
                         placeholder="jane@carrier.com"
@@ -1216,6 +1226,7 @@ export default function ArovenLandingPage() {
                     Organization / Role
                     <input
                       type="text"
+                      maxLength={160}
                       value={contactOrg}
                       onChange={(e) => setContactOrg(e.target.value)}
                       placeholder="Claims Director, Cyber MGA"
@@ -1226,6 +1237,7 @@ export default function ArovenLandingPage() {
                     Integration or vertical notes
                     <textarea
                       rows={3}
+                      maxLength={2000}
                       value={contactMessage}
                       onChange={(e) => setContactMessage(e.target.value)}
                       placeholder="Guidewire ClaimCenter, cyber/SaaS outage reconstruction..."
