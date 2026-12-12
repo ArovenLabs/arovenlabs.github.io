@@ -1,0 +1,31 @@
+# AROVEN Labs
+
+> B2B SaaS claims-intelligence platform for insurers, MGAs, and TPAs.
+
+## What AROVEN Labs Does
+AROVEN Labs reconstructs digital-service incidents from fragmented technical evidence (system logs, telemetry, transaction records, and third-party vendor feeds), runs modular algorithms, cross-validates findings, and returns an auditable, confidence-scored claim verdict with a full provenance trail—in hours rather than weeks.
+
+AROVEN Labs does **not** underwrite policies, sell insurance, or replace human adjusters. It sits as the specialized claims-intelligence layer between systems of record (e.g., Guidewire ClaimCenter, Duck Creek) and systems of action (claims adjusters, SIU teams, TPA handlers).
+
+## Core Capabilities
+- **Causal Reconstruction**: Correlates heterogeneous logs, telemetry, and transaction timelines to determine what actually happened.
+- **Evidence Cross-Validation & Integrity Scoring**: Surfaces inconsistencies, missing telemetry, or potential log tampering before they affect a verdict.
+- **Auditable Verdicts & Provenance**: Every finding links to its source evidence, algorithm version, and confidence score so insurers retain full decision authority and regulatory auditability.
+- **API-First Integration**: Modular architecture designed to plug into existing claims management systems.
+
+## Target Verticals
+- Cyber Insurance (ransomware, BEC, data-breach, outage reconstruction)
+- Cloud & SaaS Service Disruption (business interruption, SLA vs. excluded causes)
+- FinTech & Payment-System Failures (transaction/API outages, subrogation signals)
+- Connected Mobility & IoT (telemetry vs. physical/software causation)
+- Healthcare Technology & Telemedicine (clinical system downtime, data integrity)
+- Telecom & Critical Infrastructure (network-event timeline reconstruction)
+
+## Target Buyers
+- Specialty cyber insurers and cyber MGAs
+- Mid-sized commercial P&C carriers
+- Third-Party Administrators (TPAs) and reinsurers
+
+## Links & Contact
+- Website: https://arovenlabs.github.io/
+- Contact / Technical Demo: harshitg9550@gmail.com
